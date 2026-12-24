@@ -3,6 +3,8 @@
 
 <img src="https://user18050.na.imgto.link/public/20261224/f36ae947f7dbd61d90477116-img-6075.avif" alt="img-6075.avif" />
 
+⠀ 
+<img src="https://user18050.na.imgto.link/public/20261224/5f9f0a2049068fe9fc9891de-img-3124.gif" alt="img-3124.gif" />
 
 <p align=“center”>
 <a href=https://hypn0chr0mia.straw.page>STRAWPAGE</a>
