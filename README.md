@@ -3,12 +3,12 @@
 
 <img src="https://user18050.na.imgto.link/public/20261224/f36ae947f7dbd61d90477116-img-6075.avif" alt="img-6075.avif" />
 
-    “𝘐 𝘸𝘢𝘯𝘵 𝘵𝘰 𝘣𝘦 𝘸𝘩𝘢𝘵 𝘺𝘰𝘶 𝘢𝘳𝘦, 𝘴𝘦𝘦 𝘸𝘩𝘢𝘵 𝘺𝘰𝘶 𝘴𝘦𝘦, 𝘭𝘰𝘷𝘦 𝘸𝘩𝘢𝘵 𝘺𝘰𝘶 𝘭𝘰𝘷𝘦.”
+“𝘐 𝘸𝘢𝘯𝘵 𝘵𝘰 𝘣𝘦 𝘸𝘩𝘢𝘵 𝘺𝘰𝘶 𝘢𝘳𝘦, 𝘴𝘦𝘦 𝘸𝘩𝘢𝘵 𝘺𝘰𝘶 𝘴𝘦𝘦, 𝘭𝘰𝘷𝘦 𝘸𝘩𝘢𝘵 𝘺𝘰𝘶 𝘭𝘰𝘷𝘦.”
 ⠀ 
 <img src="https://user18050.na.imgto.link/public/20261224/5f9f0a2049068fe9fc9891de-img-3124.gif" alt="img-3124.gif" />
 
 <p align=“center”>
-<a href=https://hypn0chr0mia.straw.page>STRAWPAGE</a>
+<a href=https://hypn0chr0mia.straw.page>₍^. .^₎⟆ . New Strawpage ! </a>
 
 ⠀ 
 <img src="https://user18050.na.imgto.link/public/20261224/60b4e55949c2434c0a44bdca-img-5523.avif" alt="img-5523.avif" />
