@@ -2,7 +2,6 @@
 
 
 <img src="https://user18050.na.imgto.link/public/20261224/f36ae947f7dbd61d90477116-img-6075.avif" alt="img-6075.avif" />
-
 “𝘐 𝘸𝘢𝘯𝘵 𝘵𝘰 𝘣𝘦 𝘸𝘩𝘢𝘵 𝘺𝘰𝘶 𝘢𝘳𝘦, 𝘴𝘦𝘦 𝘸𝘩𝘢𝘵 𝘺𝘰𝘶 𝘴𝘦𝘦, 𝘭𝘰𝘷𝘦 𝘸𝘩𝘢𝘵 𝘺𝘰𝘶 𝘭𝘰𝘷𝘦.”
 ⠀⠀⠀ ⠀
 ⠀
