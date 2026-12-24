@@ -1,7 +1,6 @@
 “ Spider. Eye. Lamb. “
-
 <p align="center">
- <img src="https://komarev.com/ghpvc/?username=hendrlckeasterman&style=plastic&color=blue&label=ᛝ ݁ᛪ༙REAGENTS-WATCHING&abbreviated=true">
+ <img src="https://komarev.com/ghpvc/?username=hendrlckeasterman&style=plastic&color=blue&label=ᛝᛪ༙REAGENTS-WATCHINGᛪ༙ᛝ&abbreviated=true">
 </a>
 
 <img src="https://user18050.na.imgto.link/public/20261224/f36ae947f7dbd61d90477116-img-6075.avif" alt="img-6075.avif" />
