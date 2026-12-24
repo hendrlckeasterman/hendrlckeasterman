@@ -7,6 +7,8 @@
 <p align=“center”>
 <a href=https://hypn0chr0mia.straw.page>STRAWPAGE</a>
 
+<img src="https://user18050.na.imgto.link/public/20261224/5f9f0a2049068fe9fc9891de-img-3124.gif" alt="img-3124.gif" />
+
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
    
