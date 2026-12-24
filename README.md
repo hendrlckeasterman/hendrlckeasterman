@@ -10,11 +10,11 @@
 <p align="center">
 “ 𝘐 𝘸𝘢𝘯𝘵 𝘵𝘰 𝘣𝘦 𝘸𝘩𝘢𝘵 𝘺𝘰𝘶 𝘢𝘳𝘦, 𝘴𝘦𝘦 𝘸𝘩𝘢𝘵 𝘺𝘰𝘶 𝘴𝘦𝘦, 𝘭𝘰𝘷𝘦 𝘸𝘩𝘢𝘵 𝘺𝘰𝘶 𝘭𝘰𝘷𝘦. “ 
 <p align="center">
-──── ୨୧ ────
-
+୨୧
+<space></space>    
 <img src="https://user18050.na.imgto.link/public/20261224/5f9f0a2049068fe9fc9891de-img-3124.gif" alt="img-3124.gif" />
-──── ୨୧ ────
-
+୨୧
+<space></space>
 <p align=“center”><p align="center">
 <a href=https://hypn0chr0mia.straw.page>₍^. .^₎⟆ . New Strawpage ! </a>
 <p align="center">
