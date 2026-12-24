@@ -1,7 +1,7 @@
 “ Spider. Eye. Lamb. “
 
 
-
+<img src="https://user18050.na.imgto.link/public/20261224/f36ae947f7dbd61d90477116-img-6075.avif" alt="img-6075.avif" />
 
 
 <p align=“center”>
