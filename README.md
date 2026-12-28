@@ -16,7 +16,7 @@
 ୨୧
 <space></space>
 <p align=“center”><p align="center">
-<a href=https://hypn0chr0mia.straw.page>₍^. .^₎⟆ . New Strawpage ! </a>
+<a href=https://hypn0chr0mia.straw.page>₍^. .^₎⟆ . Strawpage!</a> <a href=https://github.com/FRANC0YLE>⋮ ⌗ ┆ ALT GITHUB</a>
 <p align="center">
 ──── ୨୧ ──── 
 <img src="https://user18050.na.imgto.link/public/20261224/60b4e55949c2434c0a44bdca-img-5523.avif" alt="img-5523.avif" />
